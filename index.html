@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search — 更聪明地找到答案</title>
+  <meta name="description" content="Search 品牌官网：更聪明地找到答案。" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔍</text></svg>" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Search 首页">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-text">Search</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#features">功能</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Brand · Search</p>
+          <h1>更聪明地<br /><span class="grad">找到答案</span></h1>
+          <p class="lead">
+            Search 帮助你从海量信息中快速定位真正有价值的内容——
+            少一点噪音，多一点确定。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">立即开始</a>
+            <a class="btn btn-ghost" href="#features">了解功能</a>
+          </div>
+          <dl class="hero-stats" aria-label="品牌数据">
+            <div>
+              <dt>响应速度</dt>
+              <dd>&lt; 200ms</dd>
+            </div>
+            <div>
+              <dt>信息覆盖</dt>
+              <dd>全网聚合</dd>
+            </div>
+            <div>
+              <dt>用户满意度</dt>
+              <dd>4.9 / 5</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="search-mock">
+            <div class="search-bar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+              </svg>
+              <span class="typed" id="typedText"></span><span class="caret"></span>
+            </div>
+            <ul class="search-results">
+              <li><span class="tag">推荐</span>精准结果，按相关性排序</li>
+              <li><span class="tag alt">实时</span>索引秒级更新</li>
+              <li><span class="tag">安全</span>隐私优先，数据加密</li>
+            </ul>
+          </div>
+          <div class="glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>为什么选择 Search</h2>
+          <p class="section-sub">三件事做到极致：快、准、稳。</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>极速检索</h3>
+            <p>毫秒级响应，输入即出结果，不等待、不卡顿。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎯</div>
+            <h3>精准匹配</h3>
+            <p>语义理解 + 智能排序，真正懂你想要什么。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔒</div>
+            <h3>隐私安全</h3>
+            <p>端到端加密，你的搜索记录只属于你自己。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>全网覆盖</h3>
+            <p>聚合多源内容，一个入口看遍整个互联网。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3>全端可用</h3>
+            <p>桌面、平板、手机一致体验，随时随地开搜。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧩</div>
+            <h3>开放集成</h3>
+            <p>提供 API 与插件，轻松嵌入你自己的产品。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>关于 Search</h2>
+          <p>
+            Search 是一个以「让信息触手可及」为使命的品牌。
+            我们相信，好的搜索不该让人学会迁就工具，而应该让工具读懂人。
+          </p>
+          <p>
+            无论你是学生、研究者，还是日常需要快速查证的普通人，
+            Search 都希望成为你打开浏览器后的第一个动作。
+          </p>
+          <ul class="checklist">
+            <li>以用户隐私为底线</li>
+            <li>以结果质量为标准</li>
+            <li>以持续迭代为习惯</li>
+          </ul>
+        </div>
+        <div class="about-panel" aria-hidden="true">
+          <blockquote>
+            “信息不稀缺，稀缺的是<strong>找到对的那一条</strong>。”
+          </blockquote>
+          <p class="about-panel-foot">— Search 品牌主张</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-wrap">
+        <header class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>联系我们</h2>
+          <p class="section-sub">合作、反馈或只是打个招呼，都欢迎。</p>
+        </header>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">姓名</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼你" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">邮箱</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="field field-full">
+            <label for="message">留言</label>
+            <textarea id="message" name="message" rows="4" placeholder="想聊什么？" required></textarea>
+          </div>
+          <div class="field field-full">
+            <button class="btn btn-primary" type="submit">发送留言</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-text">Search</span>
+      </a>
+      <p>© <span id="year"></span> Search. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#features">功能</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
